@@ -1,0 +1,20 @@
+{
+  "name": "gold-tracker",
+  "version": "1.0.0",
+  "description": "A web app that simulates gold prices and gold purchasing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AndrewMZ14/gold-tracker"
+  },
+  "license": "ISC",
+  "author": "Andrew Mwanza",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev":"nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

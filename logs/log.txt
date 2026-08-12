@@ -1,0 +1,8 @@
+12/08/2026, 08:59:39, amount paid: K4000, price per oz: k2004.2, gold sold: 1.9958088015168147 oz 
+12/08/2026, 09:00:06, amount paid: K4000, price per oz: k2009.38, gold sold: 1.9906637868397217 oz 
+12/08/2026, 09:13:27, amount paid: K100, price per oz: k2000.3, gold sold: 0.04999250112483128 oz 
+12/08/2026, 09:19:32, amount paid: K100, price per oz: k1999.94, gold sold: 0.05000150004500135 oz 
+12/08/2026, 09:21:30, amount paid: K2000, price per oz: k1999.9, gold sold: 1.0000500025001249 oz 
+12/08/2026, 09:22:37, amount paid: K4000, price per oz: k2001.18, gold sold: 1.998820695789484 oz 
+12/08/2026, 09:26:09, amount paid: K8000, price per oz: k2000.53, gold sold: 3.998940280825581 oz 
+12/08/2026, 09:27:01, amount paid: K8000, price per oz: k1999.64, gold sold: 4.000720129623332 oz 
